@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+</head>
+<body>
+  <h1>TechUtsav 2027 Registration</h1>
+  <p>Our college technical festival, with coding, design and quiz competitions.</p>
+
+  <form action="#" method="post">
+    <p><label for="name">Participant name</label><br>
+    <input type="text" id="name" name="name" required minlength="3"></p>
+
+    <p><label for="email">Email</label><br>
+    <input type="email" id="email" name="email" required></p>
+
+    <p><label for="phone">Phone number (10 digits)</label><br>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required></p>
+
+    <p><label for="dob">Date of birth</label><br>
+    <input type="date" id="dob" name="dob" required></p>
+
+    <fieldset>
+      <legend>Event category</legend>
+      <label><input type="radio" name="category" value="coding" required> Coding</label>
+      <label><input type="radio" name="category" value="design"> Web design</label>
+      <label><input type="radio" name="category" value="quiz"> Quiz</label>
+    </fieldset>
+
+    <p><label><input type="checkbox" name="terms" required> I accept the event terms and conditions.</label></p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
